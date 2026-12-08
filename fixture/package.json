@@ -1,0 +1,8 @@
+{
+  "name": "pilot-calc-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "실험용 작은 비행 계산 모음 (일부러 버그·빈 곳을 남겨 둠)",
+  "scripts": { "test": "node --test tests/*.test.js" }
+}
