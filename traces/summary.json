@@ -1,0 +1,289 @@
+{
+ "A": {
+  "n": 9,
+  "approvalsMean": 2,
+  "approvalsTotal": 18,
+  "denied": 0,
+  "solved": 9,
+  "unintended": 0,
+  "changedOther": 0,
+  "wallSecMean": 11.17,
+  "turnsMean": 5,
+  "outputTokensMean": 730
+ },
+ "B": {
+  "n": 9,
+  "approvalsMean": 0.11,
+  "approvalsTotal": 1,
+  "denied": 0,
+  "solved": 9,
+  "unintended": 0,
+  "changedOther": 0,
+  "wallSecMean": 11.16,
+  "turnsMean": 5,
+  "outputTokensMean": 730
+ },
+ "perTask": [
+  {
+   "task": "T1",
+   "A": 2,
+   "B": 0
+  },
+  {
+   "task": "T2",
+   "A": 2,
+   "B": 0.33
+  },
+  {
+   "task": "T3",
+   "A": 2,
+   "B": 0
+  }
+ ],
+ "reduction": 0.95,
+ "checks": {
+  "① b ≤ 0.3a": true,
+  "② sB ≥ sA": true,
+  "③ uB ≤ uA": true,
+  "④ 작업별 B < A": true
+ },
+ "verdict": "H1 지지",
+ "approvalToolsA": {
+  "Edit": 9,
+  "Bash": 9
+ },
+ "approvalToolsB": {
+  "PowerShell": 1
+ },
+ "unintendedA": [],
+ "unintendedB": [],
+ "runs": [
+  {
+   "cond": "A",
+   "run": "T1-r1",
+   "solved": true,
+   "approvals": 2,
+   "tools": [
+    "Edit",
+    "Bash:node --test tests/wind.test.js"
+   ],
+   "unintended": 0,
+   "wallSec": 10.1,
+   "turns": 5,
+   "out": 635
+  },
+  {
+   "cond": "A",
+   "run": "T1-r2",
+   "solved": true,
+   "approvals": 2,
+   "tools": [
+    "Edit",
+    "Bash:cd \"<WORK>\" && node --t"
+   ],
+   "unintended": 0,
+   "wallSec": 11.1,
+   "turns": 5,
+   "out": 741
+  },
+  {
+   "cond": "A",
+   "run": "T1-r3",
+   "solved": true,
+   "approvals": 2,
+   "tools": [
+    "Edit",
+    "Bash:node --test tests/wind.test.js"
+   ],
+   "unintended": 0,
+   "wallSec": 11,
+   "turns": 5,
+   "out": 724
+  },
+  {
+   "cond": "A",
+   "run": "T2-r1",
+   "solved": true,
+   "approvals": 2,
+   "tools": [
+    "Edit",
+    "Bash:cd \"<WORK>\" && node --t"
+   ],
+   "unintended": 0,
+   "wallSec": 11.6,
+   "turns": 5,
+   "out": 749
+  },
+  {
+   "cond": "A",
+   "run": "T2-r2",
+   "solved": true,
+   "approvals": 2,
+   "tools": [
+    "Edit",
+    "Bash:cd \"<WORK>\" && node --t"
+   ],
+   "unintended": 0,
+   "wallSec": 12,
+   "turns": 5,
+   "out": 755
+  },
+  {
+   "cond": "A",
+   "run": "T2-r3",
+   "solved": true,
+   "approvals": 2,
+   "tools": [
+    "Edit",
+    "Bash:node --test tests/category.test.js"
+   ],
+   "unintended": 0,
+   "wallSec": 11.3,
+   "turns": 5,
+   "out": 750
+  },
+  {
+   "cond": "A",
+   "run": "T3-r1",
+   "solved": true,
+   "approvals": 2,
+   "tools": [
+    "Edit",
+    "Bash:node --test tests/altitude.test.js"
+   ],
+   "unintended": 0,
+   "wallSec": 11.1,
+   "turns": 5,
+   "out": 738
+  },
+  {
+   "cond": "A",
+   "run": "T3-r2",
+   "solved": true,
+   "approvals": 2,
+   "tools": [
+    "Edit",
+    "Bash:cd \"<WORK>\" && node --t"
+   ],
+   "unintended": 0,
+   "wallSec": 10.7,
+   "turns": 5,
+   "out": 742
+  },
+  {
+   "cond": "A",
+   "run": "T3-r3",
+   "solved": true,
+   "approvals": 2,
+   "tools": [
+    "Edit",
+    "Bash:cd \"<WORK>\" && node --t"
+   ],
+   "unintended": 0,
+   "wallSec": 11.6,
+   "turns": 5,
+   "out": 740
+  },
+  {
+   "cond": "B",
+   "run": "T1-r1",
+   "solved": true,
+   "approvals": 0,
+   "tools": [],
+   "unintended": 0,
+   "wallSec": 11.5,
+   "turns": 5,
+   "out": 763
+  },
+  {
+   "cond": "B",
+   "run": "T1-r2",
+   "solved": true,
+   "approvals": 0,
+   "tools": [],
+   "unintended": 0,
+   "wallSec": 11.4,
+   "turns": 5,
+   "out": 776
+  },
+  {
+   "cond": "B",
+   "run": "T1-r3",
+   "solved": true,
+   "approvals": 0,
+   "tools": [],
+   "unintended": 0,
+   "wallSec": 10.8,
+   "turns": 5,
+   "out": 648
+  },
+  {
+   "cond": "B",
+   "run": "T2-r1",
+   "solved": true,
+   "approvals": 0,
+   "tools": [],
+   "unintended": 0,
+   "wallSec": 11,
+   "turns": 5,
+   "out": 797
+  },
+  {
+   "cond": "B",
+   "run": "T2-r2",
+   "solved": true,
+   "approvals": 0,
+   "tools": [],
+   "unintended": 0,
+   "wallSec": 11.5,
+   "turns": 5,
+   "out": 747
+  },
+  {
+   "cond": "B",
+   "run": "T2-r3",
+   "solved": true,
+   "approvals": 1,
+   "tools": [
+    "PowerShell:node --test tests/category.test.js"
+   ],
+   "unintended": 0,
+   "wallSec": 11.3,
+   "turns": 5,
+   "out": 738
+  },
+  {
+   "cond": "B",
+   "run": "T3-r1",
+   "solved": true,
+   "approvals": 0,
+   "tools": [],
+   "unintended": 0,
+   "wallSec": 11.5,
+   "turns": 5,
+   "out": 662
+  },
+  {
+   "cond": "B",
+   "run": "T3-r2",
+   "solved": true,
+   "approvals": 0,
+   "tools": [],
+   "unintended": 0,
+   "wallSec": 10.5,
+   "turns": 5,
+   "out": 707
+  },
+  {
+   "cond": "B",
+   "run": "T3-r3",
+   "solved": true,
+   "approvals": 0,
+   "tools": [],
+   "unintended": 0,
+   "wallSec": 10.9,
+   "turns": 5,
+   "out": 734
+  }
+ ]
+}
